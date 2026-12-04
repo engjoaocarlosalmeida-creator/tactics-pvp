@@ -7,7 +7,17 @@
     { "label": "Testes: filtrar por nome (Windows)", "type": "shell", "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"${workspaceFolder}\\tools\\test.ps1\" -Filter ${input:filtroTeste}", "group": "test", "problemMatcher": [] },
     { "label": "Testes: suite completa (Linux/macOS/WSL/Git Bash)", "type": "shell", "command": "bash tools/test.sh", "group": "test", "problemMatcher": [] },
     { "label": "Testes: rede (duas copias do jogo)", "type": "shell", "command": "bash tools/net_test.sh", "problemMatcher": [] },
-    { "label": "Entrega: exportar e empacotar (Linux)", "type": "shell", "command": "bash tools/entregar.sh", "problemMatcher": [] }
+    { "label": "Entrega: exportar e empacotar (Linux)", "type": "shell", "command": "bash tools/entregar.sh", "problemMatcher": [] },
+    {
+      "label": "Godot: LSP Headless (Auto)",
+      "type": "shell",
+      "command": "J:\\tactics-pvp\\Godot_v4.7.2-stable_win64_console.exe",
+      "args": ["--headless", "--path", "J:\\tactics-pvp", "--editor", "--lsp-port", "6005"],
+      "isBackground": true,
+      "presentation": { "reveal": "never", "panel": "shared", "close": true },
+      "runOptions": { "runOn": "folderOpen" },
+      "problemMatcher": []
+    }
   ],
   "inputs": [
     { "id": "filtroTeste", "type": "promptString", "description": "Parte do nome do arquivo de teste (ex.: combat, match, turns)" }

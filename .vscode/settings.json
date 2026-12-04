@@ -1,5 +1,5 @@
 {
-  "godot_tools.gdscript_lsp_server_port": 6005,
+  
   "files.exclude": {
     "**/.godot": true,
     "**/*.import": true
@@ -23,7 +23,9 @@
   "[markdown]": {
     "editor.wordWrap": "on"
   },
-  "godotTools.editorPath.godot4": "Godot_v4.7.2-stable_win64.exe",
+  "godotTools.editorPath.godot4": "J:\\tactics-pvp\\Godot_v4.7.2-stable_win64.exe",
+  "godotTools.lsp.headless": true,
+  "godotTools.lsp.serverPort": 6005,
   "chat.permissions.default": "autopilot",
   "chat.autopilot.advanced.enabled": true,
   "chat.agent.sandbox.network.allowLocalNetwork": true,
@@ -33,12 +35,12 @@
   "inlineChat.notebookAgent": false,
   "inlineChat.defaultModel": "Auto (copilot)",
   "security.workspace.trust.enabled": true,
-  "yaml.schemas": {
-    "file:///c:/Users/joaoc/.vscode/extensions/continue.continue-2.0.0-win32-x64/config-yaml-schema.json": "file:///c%3A/Users/joaoc/OneDrive/Documents%20One/TactisPVP/tactics-pvp/.continue/agents/new-config-1.yaml"
-  },
+  
   "chat.agent.sandbox.enabled": "off",
   "chat.implicitContext.enabled": {
     "panel": "never"
   },
-  "github.copilot.chat.codesearch.enabled": false
+  "github.copilot.chat.codesearch.enabled": false,
+  "chat.agent.defaultMode": "agent",
+  "chat.agent.enabled": true
 }
